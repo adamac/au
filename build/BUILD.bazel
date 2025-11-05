@@ -18,6 +18,7 @@ string_flag(
     name = "requested_compiler_flag",
     build_setting_default = "",
     values = [
+        "",
         "clang11",
         "clang14",
         "gcc10",

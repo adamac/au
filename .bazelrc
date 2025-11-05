@@ -31,8 +31,7 @@ build:gcc10 --features=static_libstdcxx
 build:clang --config=clang14
 build:gcc --config=gcc10
 
-# Compile with clang by default
-build --config=clang14
+# Compile with the host toolchain by default. Opt in to specific compilers with --config=clang14/clang11/gcc10.
 
 # Show test output when there are errors.
 # Making this true by default significantly improves developer experience.
